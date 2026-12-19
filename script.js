@@ -17,3 +17,18 @@ if (savedTheme === "light") {
   document.body.classList.add("light");
   themeButton.textContent = "☾";
 }
+
+// TML GAME SEARCH
+
+const gameSearch = document.getElementById("gameSearch");
+
+if (gameSearch) {
+  gameSearch.addEventListener("input", () => {
+    const search = gameSearch.value.toLowerCase();
+
+    document.querySelectorAll(".game-card").forEach(card => {
+      const name = card.dataset.name.toLowerCase();
+      card.hidden = !name.includes(search);
+    });
+  });
+}
