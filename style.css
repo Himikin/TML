@@ -256,6 +256,54 @@ body.light header {
     grid-template-columns: 1fr;
   }
 
+/* TML GAMES */
+
+.game-search {
+  width: 100%;
+  max-width: 420px;
+  padding: 14px 16px;
+  margin: 0 0 25px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  outline: none;
+  font-family: inherit;
+}
+
+.game-search:focus {
+  border-color: var(--gold);
+}
+
+.game-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.game-sources .eyebrow {
+  flex-basis: 100%;
+}
+
+.game-sources a {
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 13px;
+  padding: 13px 17px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  transition: background 0.2s;
+}
+
+.game-sources a:hover {
+  background: var(--surface-hover);
+}
+
+.game-card[hidden] {
+  display: none;
+}
+
   .hero {
     min-height: 480px;
   }
